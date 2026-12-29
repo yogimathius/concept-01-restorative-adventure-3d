@@ -3,7 +3,7 @@
 # Broken Waterway — design handoff
 
 Status snapshot: 2026-09-27, after the human character foundation replacement.
-Project: `/Users/mathiusjohnson/Desktop/projects/game-lab/godot/concept-01-restorative-zelda-3d`.
+Project: `concept-01-restorative-adventure-3d`.
 Working title: **The Broken Waterway**; Godot application name: **Broken Ford**.
 
 ## 1. Product vision and user constraints

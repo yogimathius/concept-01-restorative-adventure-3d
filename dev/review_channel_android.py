@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "builds/playtest/channel-first-route"
 ADB = "/Users/mathiusjohnson/Library/Android/sdk/platform-tools/adb"
-PACKAGE = "dev.gamelab.restorativezelda3d"
+PACKAGE = "dev.gamelab.restorativeadventure3d"
 SAVE = "files/restoration-journey.json"
 
 
