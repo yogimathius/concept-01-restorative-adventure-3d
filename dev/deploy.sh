@@ -3,8 +3,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 GODOT="/Users/mathiusjohnson/Downloads/Godot.app/Contents/MacOS/Godot"
-PACKAGE="dev.gamelab.restorativezelda3d"
-APK_PATH="builds/android/restorative-zelda-3d-debug.apk"
+PACKAGE="dev.gamelab.restorativeadventure3d"
+APK_PATH="builds/android/restorative-adventure-3d-debug.apk"
 export ANDROID_HOME="$HOME/Library/Android/sdk"
 export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
 

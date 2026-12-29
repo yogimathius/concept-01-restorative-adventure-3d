@@ -4,7 +4,7 @@ Status: **user-supplied story-agent assignment, 2026-09-27**. Use this brief for
 
 Work in:
 
-`/Users/mathiusjohnson/Desktop/projects/game-lab/godot/concept-01-restorative-zelda-3d`
+`concept-01-restorative-adventure-3d`
 
 Before proposing changes, read:
 

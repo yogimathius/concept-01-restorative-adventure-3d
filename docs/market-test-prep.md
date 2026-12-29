@@ -5,7 +5,7 @@ Status: preparation for an **uncoached Android playtest**, 2026-09-29. This test
 ## Build under test
 
 - Use the normal two-chapter journey. The separate river-valley prototype has its own package and save and is not the current test product.
-- Export preset `Android Market Test` produces `builds/android/broken-waterway-market-test-debug.apk` with package `dev.gamelab.brokenwaterway.playtest`. Its data is separate from the existing `dev.gamelab.restorativezelda3d` install, protecting the owner's journey save. This is a sideload/debug identity, **not** the eventual Google Play package choice.
+- Export preset `Android Market Test` produces `builds/android/broken-waterway-market-test-debug.apk` with package `dev.gamelab.brokenwaterway.playtest`. Its data is separate from the main debug install (`dev.gamelab.restorativeadventure3d`), protecting the owner's journey save. This is a sideload/debug identity, **not** the eventual Google Play package choice.
 - Public-facing app label: **The Broken Waterway Playtest**. The main Android label is **The Broken Waterway**. The legacy source directory and package ID remain unchanged for save compatibility.
 - The prototype Master bus stays muted at the owner's request. Tell testers audio is intentionally absent; do not score the music/sound mix in this round.
 - Give each tester a clean first launch on their own device. Never clear the owner's main package. Record APK SHA-256 and Godot version in the session sheet.
